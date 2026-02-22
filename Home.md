@@ -87,7 +87,6 @@
 
 To complete your GitHub Wiki page, here is the Markdown text for the Utility and Supporting Classes. This ensures every collaborator mentioned in your previous "Actor" and "Core" cards has its own defined responsibilities and interactions.
 
-Markdown
 ## Utility & Supporting Classes
 
 ### **Class: QRScanner**
