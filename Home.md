@@ -82,3 +82,60 @@
 | - Alert Entrants when they are "Sampled" | LotteryEngine, Entrant |
 | - Alert Entrants if they were NOT selected | LotteryEngine |
 | - Remind Entrants of upcoming deadlines | Event |
+
+--- 
+
+To complete your GitHub Wiki page, here is the Markdown text for the Utility and Supporting Classes. This ensures every collaborator mentioned in your previous "Actor" and "Core" cards has its own defined responsibilities and interactions.
+
+Markdown
+## Utility & Supporting Classes
+
+### **Class: QRScanner**
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Interface with the device camera to capture codes | *None* |
+| - Decode QR data into a usable Event ID | Event |
+| - Handle errors for invalid or corrupted codes | Entrant |
+
+---
+
+### **Class: ImageUploader**
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Compress and format images for storage | *None* |
+| - Upload event posters to Firebase Storage | FirebaseManager |
+| - Retrieve image URLs for display in the app | Event, User |
+
+---
+
+### **Class: GPSManager**
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Request and verify device location permissions | *None* |
+| - Capture current Latitude/Longitude coordinates | EntrantLocation |
+| - Compare user location against event requirements | Event |
+
+---
+
+### **Class: QRCodeGenerator**
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Convert Event metadata into a unique QR code image | Event |
+| - Save generated QR codes to the device or cloud | FirebaseManager |
+
+---
+
+### **Class: Profile**
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Display user data (Name, Email, etc.) | User |
+| - Provide interface for profile editing and deletion | FirebaseManager |
+| - Display event participation history | NotificationList |
+
+---
+
+### **Class: DataExporter**
+| Responsibility | Collaborators |
+| :--- | :--- |
+| - Compile Enrolled Entrant data into a CSV format | NotificationList |
+| - Trigger the Android system "Share" or "Save" intent | *None* |
